@@ -1,30 +1,36 @@
 # OPACTOR
 
 <div align="center">
-  <img src="./logo.png" alt="Opactor Logo" height="120">
+  <img src="./black_profile.png" alt="Opactor Logo" height="120">
   
-  <h3>World's First Autonomous AI Business Generator</h3>
-  <p>From market discovery to monetization — we're automating the entire business lifecycle with AI-native systems that create and grow themselves.</p>
+  <h3>Building Autonomous Software That Builds and Operates Itself</h3>
+  <p>We're pioneering the future of software development with autonomous systems that continuously build, deploy, and optimize themselves—powered by advanced AI agents.</p>
   
   <a href="mailto:contact@opactor.com">
-    <img src="https://img.shields.io/badge/Contact_Us-4A90E2?style=for-the-badge" alt="Contact Us">
+    <img src="https://img.shields.io/badge/Contact_Us-4A90E2?style=flat&logo=gmail&logoColor=white" alt="Contact Us">
   </a>
-  <a href="https://opactor.ai">
-    <img src="https://img.shields.io/badge/Visit_Opactor.ai-FF6B35?style=for-the-badge" alt="Visit Opactor.ai">
+  <a href="https://opactor.com">
+    <img src="https://img.shields.io/badge/Visit_Website-4285F4?style=flat&logo=google-chrome&logoColor=white" alt="Visit Website">
   </a>
 </div>
 
 <br>
 
 <div align="center">
-  <a href="https://opactor.com">
-    <img src="https://img.shields.io/badge/OPACTOR-000000?style=for-the-badge" alt="OPACTOR">
-  </a>
-  <a href="https://x.com/opactor_ai">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  <a href="https://x.com/aaron_xong">
+    <img src="https://img.shields.io/badge/Follow-@aaron__xong-000000?style=flat&logo=x&logoColor=white" alt="Follow on X">
   </a>
   <a href="https://www.linkedin.com/company/opactor/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Join%20Us-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/opactorai/Claudable">
+    <img src="https://img.shields.io/badge/Claudable-GitHub-181717?style=flat&logo=github&logoColor=white" alt="Claudable">
+  </a>
+  <a href="https://clink.new">
+    <img src="https://img.shields.io/badge/Clink-Web%20Service-000000?style=flat&logo=web&logoColor=white" alt="Clink">
+  </a>
+  <a href="https://deepcon.ai">
+    <img src="https://img.shields.io/badge/Deepcon-Web%20Service-000000?style=flat&logo=web&logoColor=white" alt="Deepcon">
   </a>
 </div>
 
@@ -32,55 +38,115 @@
 
 ## Why Opactor?
 
-**AI is changing everything.** People no longer write code—they simply tell AI what they want. AI is evolving beyond assistants to become autonomous agents. And so, business must evolve too.
+**Software is evolving.** Traditional development cycles—write, test, deploy, maintain—are being reimagined. We're building autonomous software systems that can build themselves, deploy themselves, and continuously optimize their own operations without constant human intervention.
 
-Beyond augmenting business decisions. Beyond automating vertical tasks. AI now independently discovers business opportunities, builds software products, and executes sales—entirely on its own. All powered by our proprietary AI Agent technology.
+Our vision is simple: **software that autonomously creates and operates itself**. From code generation to deployment, from monitoring to self-healing, our AI-powered infrastructure handles the entire lifecycle. This isn't just automation—it's true software autonomy.
 
-Our AI Agent, **Abiz (Artificial Business) Agent**, never sleeps. When pain points emerge anywhere in the world, it's the first to detect them, instantly creating software businesses that generate value.
+We leverage cutting-edge AI agents and intelligent orchestration to create software that:
+- **Builds itself** from natural language descriptions
+- **Deploys itself** with zero-configuration infrastructure
+- **Operates itself** with autonomous monitoring and optimization
+- **Evolves itself** based on usage patterns and feedback
 
-**The AI business revolution starts here.**
+**The future of software is autonomous.**
 
 ## Our Core Projects
 
 ### Claudable
+
 <a href="https://github.com/opactorai/Claudable">
-  <img align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=opactorai&repo=Claudable&theme=light" />
+  <img src="./claudable.png" alt="Claudable" style="width: 100%;">
 </a>
 
-**[Claudable](https://github.com/opactorai/clovable)** - AI-Powered Development Platform  
-Revolutionary platform that transforms ideas into fully functional applications using advanced AI agents and automated development workflows.
+**[Claudable](https://github.com/opactorai/Claudable)** - Open-Source AI Web Builder
+
+The most powerful way to build web applications with AI agents. Connect your CLI agent (Claude Code, Cursor, Codex), describe what you want, and watch as Claudable generates production-ready Next.js applications with live preview, instant deployment, and zero configuration.
+
+- Natural language to full-stack app in minutes
+- Real-time preview with hot reload
+- One-click deploy to Vercel
+- GitHub integration & Supabase database
+- Available as desktop app (Mac/Windows/Linux)
+
+Try it free at **[clink.new](https://clink.new)** or self-host with our open-source repo.
+
+<br clear="right"/>
+
+### Clink
+
+<a href="https://clink.new">
+  <img src="./clink.png" alt="Clink" style="width: 100%;">
+</a>
+
+**[Clink](https://clink.new)** - Web-Based Claudable Service
+
+Don't want to set up locally? Clink is the instant, web-based version of Claudable. Connect your AI coding agent directly in your browser and start building—no installation, no configuration, just pure development power.
+
+- Zero setup required—works in any browser
+- Secure connection to your local CLI agents
+- Cloud workspace with automatic syncing
+- Same powerful features as Claudable desktop
+- Free tier available
+
+**Link your agent → Click to build → Ship instantly**
+
+<br/>
+
+### Deepcon
+
+<a href="https://deepcon.ai">
+  <img src="./deepcon.png" alt="Deepcon" style="width: 100%;">
+</a>
+
+**[Deepcon](https://deepcon.ai)** - The Most Accurate Context for Your Coding Agent
+
+Token-optimized context delivery for AI coding agents. Deepcon provides the most precise, up-to-date context from 10,000+ official docs, web search, and deep research—with 90% accuracy and 10x faster than traditional methods.
+
+- 10,000+ official framework & language docs
+- 90% context accuracy (vs 65% competitors)
+- Sub-7 second response time
+- Token-efficient: 2,365 avg tokens vs 5,626 competitors
+- Always up-to-date with latest APIs and releases
+- Optimized for Claude Code, Codex, Cursor, and all major agents
+
+When your agent needs to know something, Deepcon delivers exactly what's needed—nothing more, nothing less.
 
 <br clear="right"/>
 
 ## Our Mission
 
-We're pioneering the future of autonomous business creation. Our mission is to democratize entrepreneurship by leveraging cutting-edge AI technology that can:
+We're building the infrastructure for autonomous software. Our mission is to democratize software development by creating tools and systems that enable:
 
-- **Discover Market Opportunities** - Automatically identify pain points and business opportunities worldwide
-- **Build Software Products** - Generate complete software solutions without human intervention
-- **Execute Sales & Marketing** - Handle customer acquisition and revenue generation autonomously
-- **Scale & Optimize** - Continuously improve and grow businesses based on market feedback
+- **Autonomous Development** - AI agents that write, test, and deploy production code
+- **Self-Operating Systems** - Software that monitors, heals, and optimizes itself
+- **Intelligent Context** - Precise, token-efficient knowledge delivery for AI agents
+- **Zero-Friction Creation** - From idea to deployment in minutes, not months
 
-## Technology
+## Technology Stack
 
-Our proprietary AI Agent technology represents the next evolution in artificial intelligence:
+Our products are built on cutting-edge AI agent technology:
 
-- **Autonomous Decision Making** - Independent business strategy and execution
-- **Market Intelligence** - Real-time global market analysis and opportunity detection
-- **Product Development** - End-to-end software creation and deployment
-- **Business Operations** - Automated customer service, sales, and growth optimization
+- **Multi-Agent Orchestration** - Coordinate multiple AI agents for complex tasks
+- **Intelligent Context Systems** - Token-optimized knowledge retrieval and delivery
+- **Real-Time Code Generation** - Live preview and instant deployment pipelines
+- **Self-Healing Infrastructure** - Autonomous monitoring and optimization systems
 
 ---
 
 <div align="center">
   <p>
-    <strong>Ready to join the AI business revolution?</strong><br>
-    <a href="mailto:contact@opactor.com">Contact us</a> and discover the future of autonomous business
+    <strong>Ready to build autonomous software?</strong>
   </p>
   
   <br>
   
-  <a href="https://opactor.ai">Visit our website</a> • 
-  <a href="https://x.com/opactor_ai">Follow on X</a> • 
-  <a href="mailto:contact@opactor.com">Get in touch</a>
+  <a href="mailto:contact@opactor.com">
+    <img src="https://img.shields.io/badge/Contact_Us-4A90E2?style=flat&logo=gmail&logoColor=white" alt="Contact Us">
+  </a>
+  <a href="https://opactor.com">
+    <img src="https://img.shields.io/badge/Visit_Website-4285F4?style=flat&logo=google-chrome&logoColor=white" alt="Visit Website">
+  </a>
+  <a href="https://x.com/aaron_xong">
+    <img src="https://img.shields.io/badge/Follow-@aaron__xong-000000?style=flat&logo=x&logoColor=white" alt="Follow on X">
+  </a>
 </div>
