@@ -51,6 +51,26 @@ We build one product for each layer. Our bet: the companies that ship this infra
 
 ## Our Products
 
+### Anymorph — the Discover layer
+
+<a href="https://anymorph.ai">
+  <img src="./anymorph.png" alt="Anymorph" style="width: 100%;">
+</a>
+
+**[Anymorph](https://anymorph.ai)** — Generative Engine Optimization (GEO) Platform
+
+Users are moving from Google to ChatGPT, Gemini, and Perplexity. Anymorph is the GEO platform that measures how your brand shows up in AI answers, identifies what's missing, and auto-generates AI-optimized pages to close the gap.
+
+- Real-time visibility tracking across ChatGPT, Gemini, Perplexity, Claude, Copilot, and more
+- Competitor analysis inside the AI answer space
+- Auto-generated, AI-optimized landing pages deployed to your own domain
+- Drops in as a proxy layer — works with any existing tech stack
+- Built for brands that want to be the answer, not just a result
+
+**Be the answer, not just a link.**
+
+<br clear="right"/>
+
 ### Claudable — the Create layer
 
 <a href="https://github.com/opactorai/Claudable">
@@ -111,22 +131,6 @@ Token-optimized context delivery for AI coding agents. Deepcon provides the most
 When your agent needs to know something, Deepcon delivers exactly what's needed — nothing more, nothing less.
 
 <br clear="right"/>
-
-### Anymorph — the Discover layer
-
-**[Anymorph](https://anymorph.ai)** — Generative Engine Optimization (GEO) Platform
-
-Users are moving from Google to ChatGPT, Gemini, and Perplexity. Anymorph is the GEO platform that measures how your brand shows up in AI answers, identifies what's missing, and auto-generates AI-optimized pages to close the gap.
-
-- Real-time visibility tracking across ChatGPT, Gemini, Perplexity, Claude, Copilot, and more
-- Competitor analysis inside the AI answer space
-- Auto-generated, AI-optimized landing pages deployed to your own domain
-- Drops in as a proxy layer — works with any existing tech stack
-- Built for brands that want to be the answer, not just a result
-
-**Be the answer, not just a link.**
-
-<br/>
 
 ## Our Mission
 
