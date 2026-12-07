@@ -20,4 +20,4 @@ We measure how AI engines like ChatGPT, Gemini, and Perplexity mention and cite 
 
 ### Open Source
 
-- **[Claudable](https://github.com/anymorph-ai/Claudable)** — Open-source web builder powered by local CLI coding agents (Claude Code, Codex, Gemini CLI, Cursor Agent).
+- **[Morph Code](https://github.com/anymorph-ai/morph-code)** — Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and support for Antigravity (agy), Claude Code, Codex, and OpenAI/Anthropic-compatible providers.
